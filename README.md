@@ -12,13 +12,13 @@ Hidden information: firms don't observe rival menus when choosing. Buyers have h
 
 ## Dependencies
 
-Built on the [Mieza Clojure SDK](https://github.com/tacktechai/mieza-clj-sdk) (`ExtensiveFormGame` protocol + pricing domain entities).
+Built on the [Mieza Clojure SDK](https://github.com/mieza-ai/mieza-clj-sdk) (`ExtensiveFormGame` protocol + pricing domain entities).
 
 ## Usage
 
 ```clojure
 ;; deps.edn
-{:deps {mieza/game-pricing {:git/url "https://github.com/tacktechai/mieza-game-pricing.git"
+{:deps {mieza/game-pricing {:git/url "https://github.com/mieza-ai/mieza-game-pricing.git"
                              :git/sha "..."}}}
 ```
 
