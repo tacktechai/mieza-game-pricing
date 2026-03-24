@@ -1,0 +1,7 @@
+{:id :pricing-game
+ :name "Pricing Game"
+ :description "Simultaneous pricing competition under hidden information with explicit buyer choice."
+ :player-counts [3 4 5 6 7 8 9 10]
+ :perfect-information? false
+ :schema-ns josh.game.library.pricing-game.schema
+ :game-ns josh.game.library.pricing-game.core}

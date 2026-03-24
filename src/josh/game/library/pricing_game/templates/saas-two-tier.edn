@@ -1,0 +1,57 @@
+{:name "SaaS Two-Tier vs One Competitor"
+ :description "A SaaS company with Basic and Pro tiers competing against one rival."
+ :config
+ {:market_size 1000
+  :buyer_types [{:id "price_sensitive"
+                 :name "Price Sensitive"
+                 :share 0.6
+                 :base_utility 20.0
+                 :price_sensitivity 1.0
+                 :feature_weights {"seats" 1.0}}
+                {:id "power_user"
+                 :name "Power User"
+                 :share 0.4
+                 :base_utility 40.0
+                 :price_sensitivity 0.5
+                 :feature_weights {"seats" 2.0}}]
+  :firms [{:name "Your Company"
+           :menus [{:id "basic_only"
+                    :name "Basic Only"
+                    :offers [{:id "basic"
+                              :name "Basic"
+                              :price 10.0
+                              :marginal_cost 2.0
+                              :features {"seats" 1.0}}]}
+                   {:id "basic_and_pro"
+                    :name "Basic + Pro"
+                    :offers [{:id "basic"
+                              :name "Basic"
+                              :price 10.0
+                              :marginal_cost 2.0
+                              :features {"seats" 1.0}}
+                             {:id "pro"
+                              :name "Pro"
+                              :price 25.0
+                              :marginal_cost 5.0
+                              :features {"seats" 5.0}}]}]}
+          {:name "Competitor"
+           :menus [{:id "flat_rate"
+                    :name "Flat Rate"
+                    :offers [{:id "standard"
+                              :name "Standard"
+                              :price 15.0
+                              :marginal_cost 3.0
+                              :features {"seats" 2.0}}]}
+                   {:id "tiered"
+                    :name "Tiered"
+                    :offers [{:id "starter"
+                              :name "Starter"
+                              :price 8.0
+                              :marginal_cost 2.0
+                              :features {"seats" 1.0}}
+                             {:id "business"
+                              :name "Business"
+                              :price 30.0
+                              :marginal_cost 6.0
+                              :features {"seats" 4.0}}]}]}]
+  :objectives {:margin_weight 1.0}}}
